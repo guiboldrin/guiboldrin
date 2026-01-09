@@ -1,6 +1,6 @@
 # 💻👨‍💻 Guilherme Boldrin
 
-**`Estudante de ADS`**
+**`Estudante de ADS - Estágiario de TI`**
 
 Olá! Sou Guilherme Boldrin, estudante de Análise e Desenvolvimento de Sistemas na FATEC Mococa.
 
