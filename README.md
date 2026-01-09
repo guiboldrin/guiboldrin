@@ -4,7 +4,7 @@
 
 Olá! Sou Guilherme Boldrin, estudante de Análise e Desenvolvimento de Sistemas na FATEC Mococa.
 
-Apaixonado por tecnologia e desenvolvimento de software, busco minha primeira oportunidade na área de TI para aplicar meus conhecimentos em Python e SQL, além de aprender novas habilidades e contribuir com projetos desafiadores.
+Apaixonado por tecnologia e desenvolvimento de software, busco oportunidade na área de TI para aplicar meus conhecimentos em Python e SQL, além de aprender novas habilidades e contribuir com projetos desafiadores.
 
 
 
